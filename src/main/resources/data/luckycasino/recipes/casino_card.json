@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" G ", "GPG", " R "],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "P": { "item": "minecraft:paper" },
+    "R": { "item": "minecraft:red_dye" }
+  },
+  "result": { "item": "luckycasino:casino_card" }
+}
